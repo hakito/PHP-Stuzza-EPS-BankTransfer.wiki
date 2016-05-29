@@ -3,7 +3,7 @@
 * Raiffeisen (anscheinend) den im eps-Vertrag hinterlegten Namen.
 Raiffeisen zeigt $remittanceIdentifier an, Erste Bank nicht.
 
-#Bank Burgenland
+## Bank Burgenland
 
 
 
