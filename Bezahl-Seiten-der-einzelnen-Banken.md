@@ -3,7 +3,7 @@
 * Raiffeisen (anscheinend) den im eps-Vertrag hinterlegten Namen.
 Raiffeisen zeigt $remittanceIdentifier an, Erste Bank nicht.
 
-#Apothekerbank
+#Bank Burgenland
 
-![Apothekerbank](http://www.landauer.at/eps-banken/apothekerbank.png)
+
 
