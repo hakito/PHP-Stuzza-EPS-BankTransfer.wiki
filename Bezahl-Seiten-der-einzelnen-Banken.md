@@ -9,5 +9,8 @@ Raiffeisen zeigt $remittanceIdentifier an, Erste Bank nicht.
 ## Bawag / Easybank / Sparda Wien
 ![Bawag](http://www.swiftpic.org/image.uploads/04-06-2016/original-8f3b8168f9462691510019d32b11904e.png)
 
+## Erste Bank
+![Erste Bank](http://www.swiftpic.org/image.uploads/04-06-2016/original-64e5fb5621eeb2b774105db8f153fa28.png)
+
 
 
