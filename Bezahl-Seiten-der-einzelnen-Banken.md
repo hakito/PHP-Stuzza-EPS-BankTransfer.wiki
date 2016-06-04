@@ -9,8 +9,9 @@ Folgende Banken zeigen bereits *vor* dem Login Detail-Informationen über Händl
 * Raiffeisen (anscheinend) den im eps-Vertrag hinterlegten Namen.
 Raiffeisen zeigt $remittanceIdentifier an, Erste Bank nicht.
 
-### Hypo OÖ, Salzburg, Steiermark / Bank Burgenland / Brüll Kallmus / Capital Bank
+### Raiffeisen / Hypo OÖ, Salzburg, Steiermark / Bank Burgenland / Brüll Kallmus / Capital Bank
 ![Bank Burgenland](http://www.swiftpic.org/image.uploads/04-06-2016/original-01fb5252dd7c5d00ce332114104697d6.png)
+(Bei Raiffeisen weicht das Layout etwas ab)
 
 ### Bawag / Easybank / Sparda Wien
 ![Bawag](http://www.swiftpic.org/image.uploads/04-06-2016/original-8f3b8168f9462691510019d32b11904e.png)
