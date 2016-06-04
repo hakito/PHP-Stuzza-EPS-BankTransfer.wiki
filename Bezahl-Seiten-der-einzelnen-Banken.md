@@ -1,4 +1,4 @@
-### Welche Informationen werden auf der (Enduser-)Login-Seite der einzelnen Banken wie angezeigt?
+Welche Informationen werden auf der (Enduser-)Login-Seite der einzelnen Banken wie angezeigt?
 
 Stand: Juni 2016. Wenn du einen Fehler findest, mach bitte einen neuen Screenshot, lade ihn irgendwo hoch (z.B. [www.swiftpic.org](http://www.swiftpic.org/)) und baue ihn hier ein.
 
