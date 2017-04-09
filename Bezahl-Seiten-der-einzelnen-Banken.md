@@ -14,8 +14,4 @@ Folgende Banken zeigen bereits *vor* dem Login Detail-Informationen über Händl
 [![Bawag](https://preview.ibb.co/hxSLak/bawag.png)](https://ibb.co/hh1P1Q)
 
 ### Erste Bank
-![Erste Bank](http://www.swiftpic.org/image.uploads/04-06-2016/original-64e5fb5621eeb2b774105db8f153fa28.png)
-
-[url=https://imgbb.com/][img]https://image.ibb.co/noaj1Q/erste.png[/img][/url]
-[url=https://imgbb.com/]gif free upload[/url]
-
+![Erste Bank](https://image.ibb.co/noaj1Q/erste.png)
